@@ -1,0 +1,88 @@
+/* ========================================
+   SearchBar — Navbar içi arama çubuğu
+   ======================================== */
+
+.search-bar-container {
+  position: relative;
+  flex: 1;
+  max-width: 420px;
+  margin: 0 1.5rem;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-blue-fantastic);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease;
+}
+
+.search-bar:focus-within {
+  box-shadow: 0 0 0 3px rgba(201, 193, 177, 0.35);
+}
+
+.search-bar-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.6rem 1rem;
+  font-size: 0.88rem;
+  color: var(--color-palladian);
+  background: transparent;
+  font-family: inherit;
+}
+
+.search-bar-input::placeholder {
+  color: var(--color-oatmeal);
+  opacity: 0.7;
+}
+
+.search-bar-btn {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-burning-flame);
+  color: var(--color-abyssal-blue);
+  border: none;
+  padding: 0.6rem 1.15rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s ease;
+}
+
+.search-bar-btn:hover {
+  background-color: #ffc07a;
+}
+
+/* ---- Dropdown ---- */
+
+.search-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: var(--color-palladian);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(27, 38, 50, 0.18);
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.search-dropdown-item {
+  padding: 0.55rem 1rem;
+  font-size: 0.88rem;
+  color: var(--color-abyssal-blue);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.search-dropdown-item:hover {
+  background-color: var(--color-oatmeal);
+}

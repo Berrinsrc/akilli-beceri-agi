@@ -1,0 +1,15 @@
+:root {
+  --color-palladian: #EEE9DF;
+  --color-oatmeal: #C9C1B1;
+  --color-burning-flame: #FFB162;
+  --color-truffle-trouble: #A35139;
+  --color-blue-fantastic: #2C3B4D;
+  --color-abyssal-blue: #1B2632;
+}
+
+body {
+  background-color: var(--color-palladian);
+  color: var(--color-abyssal-blue);
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}

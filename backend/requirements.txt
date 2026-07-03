@@ -1,0 +1,2 @@
+# Akıllı Beceri Ağı — Backend Bağımlılıkları
+# Paketler patron tarafından belirlenecek.

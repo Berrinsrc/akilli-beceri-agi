@@ -1,0 +1,135 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-abyssal-blue);
+  color: var(--color-palladian);
+  padding: 0 2rem;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(27, 38, 50, 0.25);
+}
+
+/* ---- Logo / Proje Adı ---- */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  user-select: none;
+  text-decoration: none;
+  color: var(--color-palladian);
+  flex-shrink: 0;
+}
+
+.navbar-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--color-burning-flame), var(--color-truffle-trouble));
+  font-size: 1rem;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.navbar-brand span {
+  color: var(--color-burning-flame);
+}
+
+/* ---- Sağ Grup: Giriş + Profil ---- */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.navbar-auth-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-oatmeal);
+  text-decoration: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--color-blue-fantastic);
+  transition: background-color 0.2s ease,
+              color 0.2s ease,
+              border-color 0.2s ease;
+}
+
+.navbar-auth-link:hover {
+  background-color: var(--color-blue-fantastic);
+  color: var(--color-palladian);
+  border-color: var(--color-blue-fantastic);
+}
+
+/* ---- Profil Alanı ---- */
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  padding: 0.35rem 0.75rem;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-profile:hover {
+  background-color: var(--color-blue-fantastic);
+}
+
+.navbar-profile-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-oatmeal);
+  transition: color 0.2s ease;
+}
+
+.navbar-profile:hover .navbar-profile-name {
+  color: var(--color-palladian);
+}
+
+.navbar-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-burning-flame), var(--color-truffle-trouble));
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+}
+
+/* ---- Çıkış Butonu ---- */
+.navbar-logout-btn {
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--color-oatmeal);
+  background: transparent;
+  border: 1.5px solid var(--color-blue-fantastic);
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              color 0.2s ease,
+              border-color 0.2s ease;
+}
+
+.navbar-logout-btn:hover {
+  background-color: var(--color-truffle-trouble);
+  color: var(--color-palladian);
+  border-color: var(--color-truffle-trouble);
+}

@@ -1,0 +1,183 @@
+/* ========================================
+   Auth — Kayıt / Giriş Sayfası
+   ======================================== */
+
+.auth-page {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: calc(100vh - 64px);
+  padding: 3rem 2rem;
+  background-color: var(--color-palladian);
+  box-sizing: border-box;
+}
+
+/* ---- Kart ---- */
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 2.25rem 2rem 2rem;
+  box-shadow: 0 8px 36px rgba(27, 38, 50, 0.1);
+}
+
+/* ---- Sekmeler ---- */
+.auth-tabs {
+  display: flex;
+  gap: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--color-palladian);
+  margin-bottom: 1.75rem;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 0.7rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  color: var(--color-blue-fantastic);
+  background-color: transparent;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.auth-tab--active {
+  background-color: var(--color-burning-flame);
+  color: var(--color-abyssal-blue);
+}
+
+/* ---- Hesap Tipi Toggle ---- */
+.auth-type-toggle {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.auth-type-btn {
+  flex: 1;
+  padding: 0.6rem 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: 2px solid var(--color-oatmeal);
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--color-blue-fantastic);
+  background-color: transparent;
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.auth-type-btn--active {
+  background-color: var(--color-burning-flame);
+  border-color: var(--color-burning-flame);
+  color: var(--color-abyssal-blue);
+}
+
+/* ---- Form Alanları ---- */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.auth-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-blue-fantastic);
+  letter-spacing: 0.02em;
+}
+
+.auth-input {
+  padding: 0.75rem 1rem;
+  font-size: 0.92rem;
+  font-family: inherit;
+  color: var(--color-abyssal-blue);
+  background-color: var(--color-palladian);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.auth-input:focus {
+  border-color: var(--color-oatmeal);
+  box-shadow: 0 0 0 3px rgba(201, 193, 177, 0.3);
+}
+
+.auth-textarea {
+  resize: vertical;
+  min-height: 72px;
+  line-height: 1.5;
+}
+
+.auth-username-hint {
+  margin: -0.5rem 0 0;
+  font-size: 0.78rem;
+  color: var(--color-oatmeal);
+  padding-left: 0.25rem;
+}
+
+.auth-username-hint strong {
+  color: var(--color-truffle-trouble);
+}
+
+/* ---- Gönder Butonu ---- */
+.auth-submit {
+  margin-top: 0.5rem;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: var(--color-burning-flame);
+  color: var(--color-abyssal-blue);
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 14px rgba(255, 177, 98, 0.3);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              background-color 0.2s ease;
+}
+
+.auth-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 177, 98, 0.45);
+  background-color: #ffc07a;
+}
+
+.auth-submit:active {
+  transform: translateY(0);
+}
+
+/* ---- Alt Metin ---- */
+.auth-footer {
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--color-blue-fantastic);
+}
+
+.auth-link {
+  color: var(--color-truffle-trouble);
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.auth-link:hover {
+  color: var(--color-burning-flame);
+}

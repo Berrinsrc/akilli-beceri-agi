@@ -1,0 +1,90 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--color-palladian);
+  padding: 4rem 2rem 3rem;
+  box-sizing: border-box;
+}
+
+
+/* ---- Başlık ---- */
+.hero-title {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-abyssal-blue);
+  margin: 0 0 1.25rem;
+  max-width: 720px;
+}
+
+.hero-title .highlight {
+  color: var(--color-truffle-trouble);
+  position: relative;
+}
+
+.hero-title .highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  width: 100%;
+  height: 6px;
+  background-color: var(--color-burning-flame);
+  opacity: 0.35;
+  border-radius: 3px;
+  z-index: 0;
+}
+
+/* ---- Açıklama Metni ---- */
+.hero-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  color: var(--color-blue-fantastic);
+  max-width: 560px;
+  line-height: 1.7;
+  margin: 0 0 2.5rem;
+  opacity: 0.85;
+}
+
+/* ---- CTA Butonu ---- */
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--color-burning-flame);
+  color: var(--color-abyssal-blue);
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.9rem 2.2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 16px rgba(255, 177, 98, 0.35);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              background-color 0.2s ease;
+}
+
+.hero-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(255, 177, 98, 0.5);
+  background-color: #ffc07a;
+}
+
+.hero-cta:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(255, 177, 98, 0.3);
+}
+
+/* ---- Dekoratif Çizgi ---- */
+.hero-divider {
+  width: 60px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--color-burning-flame), var(--color-truffle-trouble));
+  margin-bottom: 2rem;
+  border: none;
+}
